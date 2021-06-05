@@ -1,6 +1,6 @@
 Welcome to the stratum-mining wiki!
 
-# Installation
+# Quick Start Guide
 
 ### OS Setup
 
@@ -67,9 +67,8 @@ sudo mysql -p mpos < stratum-mining/sql/base_structure.sql
 Note (optional): You can also create and use a sql user instead of root. Remember to give access of the database to the user.
 
 ###  Configuration
-Now that we have everything installed we can configure  `stratum-mining`  to run:
+Now that we have everything installed we can configure `stratum-mining` to run:
 ```
-cd ~
 cp stratum-mining/conf/config_sample.py stratum-mining/conf/config.py
 nano stratum-mining/conf/config.py
 ```
@@ -94,4 +93,15 @@ DB_MYSQL_PASS = '<sql_pwd>'
 POOL_TARGET = 16
 [...]
 SOLUTION_BLOCK_HASH = True
+```
+
+### Starting stratum-mining
+Change to the  `stratum-mining`  folder and fire up the service:
+```
+cd stratum-mining
+twistd -ny launcher.tac
+```
+If you want to run it in the background you can remove the  `-ny`  and replace it with  `-y`:
+```
+twistd -y launcher.tac
 ```
