@@ -70,7 +70,7 @@ DATABASE_DRIVER = 'mysql'
 DB_MYSQL_HOST = 'localhost'
 DB_MYSQL_DBNAME = 'mpos'
 DB_MYSQL_USER = '<sql_user>'
-DB_MYSQL_PASS = 'sql_pwd'
+DB_MYSQL_PASS = '<sql_pwd>'
 [...]
 POOL_TARGET = 16
 [...]
