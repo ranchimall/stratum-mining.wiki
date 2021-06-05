@@ -47,6 +47,25 @@ cd stratum-mining/externals/stratum
 sudo python setup.py install
 ```
 
+### Database Setup
+
+Install mySQL
+```
+sudo apt-get install mysql-server
+```
+If the secure installation does not launch automatically after the installation completes, enter the following command:
+```
+sudo mysql_secure_installation
+```
+This utility prompts you to define the mysql root password and other security-related options, including removing remote access to the root user and setting the root password.
+Create a database from the template
+```
+cd ~
+sudo mysql -p -e "create database mpos"
+sudo mysql -p mpos < stratum-mining/sql/base_structure.sql
+```
+Note (optional): You can also create and use a sql user instead of root. Remember to give access of the database to the user.
+
 ###  Configuration
 Now that we have everything installed we can configure  `stratum-mining`  to run:
 ```
