@@ -1,0 +1,78 @@
+Welcome to the stratum-mining wiki!
+
+# Installation
+
+### OS Setup
+
+Update your server:
+```
+sudo apt-get update
+sudo apt-get dist-upgrade
+```
+
+### Dependencies
+Install python dependencies
+```
+sudo apt-get install python-twisted python-mysqldb python-dev python-setuptools python-memcache python-simplejson python-pylibmc
+```
+Install the python modules
+```
+sudo pip install distribute
+sudo pip install setuptools-rust==0.10.3
+sudo pip install twisted
+sudo pip install ecdsa
+sudo pip install pyopenssl
+sudo pip install autobahn
+```
+
+### Download
+Download the repo
+```
+git clone https://github.com/ranchimall/stratum-mining.git
+```
+
+### Installation
+Install  `litecoin_scrypt`  and  `stratum`  (assuming you are working in your home directory):
+```
+cd stratum-mining
+git submodule init
+git submodule update
+git submodule foreach git pull origin master
+
+cd externals/litecoin_scrypt
+sudo python setup.py install
+
+cd ~
+cd stratum-mining/externals/stratum
+sudo python setup.py install
+```
+
+###  Configuration
+Now that we have everything installed we can configure  `stratum-mining`  to run:
+```
+cd ~
+cp stratum-mining/conf/config_sample.py stratum-mining/conf/config.py
+nano stratum-mining/conf/config.py
+```
+You will need to adjust some settings for this to work:
+```
+CENTRAL_WALLET = '<Your_Valid_CryptoCoin_Address>'
+[...]
+COINDAEMON_TRUSTED_HOST = 'localhost'
+COINDAEMON_TRUSTED_PORT = <rpc_port>
+COINDAEMON_TRUSTED_USER = '<rpc_user>'
+COINDAEMON_TRUSTED_PASSWORD = '<rpc_pass>'
+COINDAEMON_ALGO = 'scrypt'
+[...]
+HOSTNAME = '<yourservername>'
+[...]
+DATABASE_DRIVER = 'mysql'
+DB_MYSQL_HOST = 'localhost'
+DB_MYSQL_DBNAME = 'mpos'
+DB_MYSQL_USER = '<sql_user>'
+DB_MYSQL_PASS = 'sql_pwd'
+[...]
+POOL_TARGET = 16
+[...]
+SOLUTION_BLOCK_HASH = True
+```
