@@ -23,6 +23,7 @@ sudo pip install twisted
 sudo pip install ecdsa
 sudo pip install pyopenssl
 sudo pip install autobahn
+sudo pip install typing
 ```
 
 ### Download
