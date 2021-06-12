@@ -2,9 +2,9 @@
 # Miner: Quick Start Guide
 
 ## Create account
-Register [here](https://rm-pool.duckdns.org/index.php?page=register), or [Login](https://rm-pool.duckdns.org/index.php?page=login) if you already have account
-After registration verify your email by opening the link sent to your email Inbox (check spam if its not in Inbox).
-Create a [worker](https://rm-pool.duckdns.org/index.php?page=account&action=workers) that will be used by the miner to login
+- Register [here](https://rm-pool.duckdns.org/index.php?page=register), or [Login](https://rm-pool.duckdns.org/index.php?page=login) if you already have account
+- After registration verify your email by opening the link sent to your email Inbox (check spam if its not in Inbox).
+- Create a [worker](https://rm-pool.duckdns.org/index.php?page=account&action=workers) that will be used by the miner to login
 
 ## CPU Mining
 
