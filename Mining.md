@@ -54,11 +54,13 @@ minerd -o stratum+tcp://rm-pool.duckdns.org:3333 -a scrypt -u <user>.<worker> -p
 The appropriate version for windows can be downloaded from [here](https://cryptomining-blog.com/460-download-cgminer-3-7-2-with-gpu-support-for-windows/) or [github](https://github.com/ckolivas/cgminer). 
 - Extract the files to a folder.
 - Delete or rename cgminer.conf
-- Create a  **.bat** file with the following content and run it.
+- Run the following command to start the miner
 ```
 ./cgminer --scrypt -o stratum+tcp://rm-pool.duckdns.org:3333 -u <user>.<worker> -p <workerpassword>
 ```
 **Note:** Remember to replace `<user>`, `<worker>` and `<workerpassword>` with the login/worker details created in step 1.
+
+**TIPS:** (Windows Only) You can create a `.bat` file with the command and run it.
 
 ## ASIC Mining
 ASIC miner units are mining devices that are manufactured specifically to mine cryptocurrencies. ASIC mining for FLO can be set up as follows.
