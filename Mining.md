@@ -56,3 +56,19 @@ The appropriate version for windows can be downloaded from  [here](http://ck.kol
 ./cgminer --scrypt -o stratum+tcp://rm-pool.duckdns.org:3333 -u <user>.<worker> -p <workerpassword>
 ```
 **Note:** Remember to replace `<user>`, `<worker>` and `<workerpassword>` with the login/worker details created in step 1.
+
+## ASIC Mining
+ASIC miner units are 
+- Access the ASIC-miner admin panel by the instruction given by the manufacturer (usually, by entering the local IP address of the ASIC unit in the browser).
+- Login to the admin panel
+- Edit the coin configurations as follows
+```
+Coin: FLO
+Algorithm: scrypt
+```
+- Enter the pool configuration as follows
+```
+Pool URL: rm-pool.duckdns.org:3333
+User: <user>.<worker>
+Password: <workerpassword>
+```
