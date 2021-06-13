@@ -1,5 +1,5 @@
 
-# Miner: Quick Start Guide
+# Pool FLO Mining: Quick Start Guide
 
 ## Create account
 - Register [here](https://rm-pool.duckdns.org/index.php?page=register), or [Login](https://rm-pool.duckdns.org/index.php?page=login) if you already have account
