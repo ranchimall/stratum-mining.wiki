@@ -51,10 +51,10 @@ minerd -o stratum+tcp://rm-pool.duckdns.org:3333 -a scrypt -u <user>.<worker> -p
 ## GPU Mining
 
 ### Windows
-The appropriate version for windows can be downloaded from  [here](https://cryptomining-blog.com/460-download-cgminer-3-7-2-with-gpu-support-for-windows/) or [github](https://github.com/ckolivas/cgminer). 
-Extract the files to a folder.
-Delete or rename cgminer.conf
-Create a  **.bat** file with the following content and run it.
+The appropriate version for windows can be downloaded from [here](https://cryptomining-blog.com/460-download-cgminer-3-7-2-with-gpu-support-for-windows/) or [github](https://github.com/ckolivas/cgminer). 
+- Extract the files to a folder.
+- Delete or rename cgminer.conf
+- Create a  **.bat** file with the following content and run it.
 ```
 ./cgminer --scrypt -o stratum+tcp://rm-pool.duckdns.org:3333 -u <user>.<worker> -p <workerpassword>
 ```
