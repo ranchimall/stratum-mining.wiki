@@ -8,14 +8,6 @@
 
 ## CPU Mining
 
-### Windows
-Download the software from [here](https://sourceforge.net/projects/cpuminer/) and extract it to a folder. Create a *.bat* file in the same folder with the following content
-```
-./minerd.exe -o stratum+tcp://rm-pool.duckdns.org:3333 -a scrypt -u <user>.<worker> -p <workerpassword>
-```
-Run the bat file.
-**Note:** Remember to replace `<user>`, `<worker>` and `<workerpassword>` with the login/worker details created in step 1.
-
 ### Linux
 #### Install pre-requisites
 ```
@@ -46,6 +38,13 @@ Run the following command to start the miner
 ```
 minerd -o stratum+tcp://rm-pool.duckdns.org:3333 -a scrypt -u <user>.<worker> -p <workerpassword>
 ```
+
+### Windows
+Download the software from [here](https://sourceforge.net/projects/cpuminer/) and extract it to a folder. Create a *.bat* file in the same folder with the following content
+```
+./minerd.exe -o stratum+tcp://rm-pool.duckdns.org:3333 -a scrypt -u <user>.<worker> -p <workerpassword>
+```
+Run the bat file.
 **Note:** Remember to replace `<user>`, `<worker>` and `<workerpassword>` with the login/worker details created in step 1.
 
 ## GPU Mining
