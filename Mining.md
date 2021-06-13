@@ -58,7 +58,7 @@ The appropriate version for windows can be downloaded from  [here](http://ck.kol
 **Note:** Remember to replace `<user>`, `<worker>` and `<workerpassword>` with the login/worker details created in step 1.
 
 ## ASIC Mining
-ASIC miner units are 
+ASIC miner units are mining devices that are manufactured specifically to mine cryptocurrencies. ASIC mining for FLO can be set up as follows.
 - Access the ASIC-miner admin panel by the instruction given by the manufacturer (usually, by entering the local IP address of the ASIC unit in the browser).
 - Login to the admin panel
 - Edit the coin configurations as follows
