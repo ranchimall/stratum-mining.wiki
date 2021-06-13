@@ -68,7 +68,9 @@ Algorithm: scrypt
 ```
 - Enter the pool configuration as follows
 ```
-Pool URL: rm-pool.duckdns.org:3333
+Protocol: stratum+tcp
+Pool URL/port: rm-pool.duckdns.org:3333
 User: <user>.<worker>
 Password: <workerpassword>
 ```
+Note: in some cases, if protocol input is not separate, then it is entered in pool URL Input as `stratum+tcp://rm-pool.duckdns.org:3333`.
