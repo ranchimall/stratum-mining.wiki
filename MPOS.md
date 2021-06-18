@@ -78,6 +78,26 @@ $config['gettingstarted']['stratumurl'] = 'localhost';
 
 ```
 
-You will also need to setup a proper, **random!**  `$config['SALT']`  and another  `$config['SALTY']`  secret! If you forgot that, you will get an error message after installing MPOS:  *You absolutely SHOULD NOT leave your SALT or SALTY default changing them will require registering again*. SALT and SALTY must be a minimum of 24 characters or you will get an error message: 'SALT or SALTY is too short, they should be more than 24 characters and changing them will require users to register again.
+You will also need to set up a proper, **random!**  `$config['SALT']`  and another  `$config['SALTY']`  secret! If you forgot that, you will get an error message after installing MPOS:  *You absolutely SHOULD NOT leave your SALT or SALTY default changing them will require registering again*. SALT and SALTY must be a minimum of 24 characters or you will get an error message: 'SALT or SALTY is too short, they should be more than 24 characters and changing them will require users to register again.
 
 Edit any other configurations as required in the config file.
+
+
+### Database Setup
+**Note:** Skip this step if its already done while installing `stratum-mining`
+-   MySQL version:  `mysql Ver 14.14 Distrib 5.7.34`
+Install mySQL
+```
+sudo apt-get install mysql-server
+```
+If the secure installation does not launch automatically after the installation completes, enter the following command:
+```
+sudo mysql_secure_installation
+```
+This utility prompts you to define the mysql root password and other security-related options, including removing remote access to the root user and setting the root password. Create a database from the template
+```
+cd ~
+sudo mysql -p -e "create database mpos"
+sudo mysql -p mpos < sql/base_structure.sql
+```
+***Recommended***  *(optional)* Create and use a SQL user instead of root. Remember to give access to the database to the user.
