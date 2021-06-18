@@ -2,7 +2,7 @@
 
 ### OS Setup
 
-- Ubuntu version: `Ubuntu 18.04.5 LTS`
+- [X] Ubuntu version: `Ubuntu 18.04.5 LTS`
 
 Update your server:
 ```
@@ -11,21 +11,21 @@ sudo apt-get dist-upgrade
 ```
 
 ### Dependencies
-- Python version: `Python 2.7.17`
-- PIP version: `pip 20.3.4`
+- [X] Python version: `Python 2.7.17`
+- [X] PIP version: `pip 20.3.4`
 
 Install python dependencies
 ```
 sudo apt-get install python-twisted python-mysqldb python-dev python-setuptools python-memcache python-simplejson python-pylibmc
 ```
 Dependency versions
-- python-dev: `2.7.15~rc1-1`
-- python-mysqldb: `1.3.10-1build1`
-- python-setuptools: `39.0.1-2`
-- python-simplejson: `3.13.2-1`
-- python-pylibmc: `1.5.2-1build1`
-- python-memcache: `1.57-2ubuntu0.18.04.1`
-- python-twisted: `17.9.0-2ubuntu0.1`
+- [X] python-dev: `2.7.15~rc1-1`
+- [X] python-mysqldb: `1.3.10-1build1`
+- [X] python-setuptools: `39.0.1-2`
+- [X] python-simplejson: `3.13.2-1`
+- [X] python-pylibmc: `1.5.2-1build1`
+- [X] python-memcache: `1.57-2ubuntu0.18.04.1`
+- [X] python-twisted: `17.9.0-2ubuntu0.1`
 
 Install the python modules
 ```
@@ -38,14 +38,14 @@ sudo pip install autobahn
 sudo pip install typing
 ```
 Module versions
-- distribute: `0.7.3`
-- setuptools-rust: `0.10.3`
-- twisted: `17.9.0`
-- ecdsa: `0.17.0`
-- pyopenssl: `17.5.0`
-- autobahn: `19.11.2`
-- cryptography: `3.3.2`
-- typing: `3.10.0.0`
+- [X] distribute: `0.7.3`
+- [X] setuptools-rust: `0.10.3`
+- [X] twisted: `17.9.0`
+- [X] ecdsa: `0.17.0`
+- [X] pyopenssl: `17.5.0`
+- [X] autobahn: `19.11.2`
+- [X] cryptography: `3.3.2`
+- [X] typing: `3.10.0.0`
 
 ### Download
 Download the repo
@@ -68,10 +68,10 @@ cd ~
 cd stratum-mining/externals/stratum
 sudo python setup.py install
 ```
-- stratum version `0.3.14`
+- [X] stratum version `0.3.14`
 
 ### Database Setup
-- MySQL version: `mysql  Ver 14.14 Distrib 5.7.34`
+- [X] MySQL version: `mysql  Ver 14.14 Distrib 5.7.34`
 
 Install mySQL
 ```
