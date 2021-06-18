@@ -70,6 +70,7 @@ cd ~
 cd stratum-mining/externals/stratum
 sudo python setup.py install
 ```
+- stratum version `0.3.14`
 
 ### Database Setup
 - MySQL version: `mysql  Ver 14.14 Distrib 5.7.34`
