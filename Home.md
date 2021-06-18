@@ -5,6 +5,7 @@ Welcome to the stratum-mining wiki!
 ### OS Setup
 
 - Ubuntu version: `Ubuntu 18.04.5 LTS`
+
 Update your server:
 ```
 sudo apt-get update
@@ -14,6 +15,7 @@ sudo apt-get dist-upgrade
 ### Dependencies
 - Python version: `Python 2.7.17`
 - PIP version: `pip 20.3.4`
+
 Install python dependencies
 ```
 sudo apt-get install python-twisted python-mysqldb python-dev python-setuptools python-memcache python-simplejson python-pylibmc
@@ -62,6 +64,7 @@ sudo python setup.py install
 
 ### Database Setup
 - MySQL version: `mysql  Ver 14.14 Distrib 5.7.34`
+
 Install mySQL
 ```
 sudo apt-get install mysql-server
