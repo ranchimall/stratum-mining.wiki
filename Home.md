@@ -4,6 +4,7 @@ Welcome to the stratum-mining wiki!
 
 ### OS Setup
 
+- Ubuntu version: `Ubuntu 18.04.5 LTS`
 Update your server:
 ```
 sudo apt-get update
@@ -11,6 +12,8 @@ sudo apt-get dist-upgrade
 ```
 
 ### Dependencies
+- Python version: `Python 2.7.17`
+- PIP version: `pip 20.3.4`
 Install python dependencies
 ```
 sudo apt-get install python-twisted python-mysqldb python-dev python-setuptools python-memcache python-simplejson python-pylibmc
@@ -25,6 +28,15 @@ sudo pip install pyopenssl
 sudo pip install autobahn
 sudo pip install typing
 ```
+Verify python module version
+- distribute: `0.7.3`
+- setuptools-rust: `0.10.3`
+- twisted: `17.9.0`
+- ecdsa: `0.17.0`
+- pyopenssl: `17.5.0`
+- autobahn: `19.11.2`
+- cryptography: `3.3.2`
+- typing: `3.10.0.0`
 
 ### Download
 Download the repo
@@ -49,7 +61,7 @@ sudo python setup.py install
 ```
 
 ### Database Setup
-
+- MySQL version: `mysql  Ver 14.14 Distrib 5.7.34`
 Install mySQL
 ```
 sudo apt-get install mysql-server
