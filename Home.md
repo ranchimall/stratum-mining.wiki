@@ -20,6 +20,15 @@ Install python dependencies
 ```
 sudo apt-get install python-twisted python-mysqldb python-dev python-setuptools python-memcache python-simplejson python-pylibmc
 ```
+Dependency versions
+- python-dev: `2.7.15~rc1-1`
+- python-mysqldb: `1.3.10-1build1`
+- python-setuptools: `39.0.1-2`
+- python-simplejson: `3.13.2-1`
+- python-pylibmc: `1.5.2-1build1`
+- python-memcache: `1.57-2ubuntu0.18.04.1`
+- python-twisted: `17.9.0-2ubuntu0.1`
+
 Install the python modules
 ```
 sudo pip install distribute
@@ -30,7 +39,7 @@ sudo pip install pyopenssl
 sudo pip install autobahn
 sudo pip install typing
 ```
-Verify python module version
+Module versions
 - distribute: `0.7.3`
 - setuptools-rust: `0.10.3`
 - twisted: `17.9.0`
