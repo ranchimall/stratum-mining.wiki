@@ -1,6 +1,4 @@
-Welcome to the stratum-mining wiki!
-
-# Quick Start Guide
+# Stratum-Mining: Quick Start Guide
 
 ### OS Setup
 
