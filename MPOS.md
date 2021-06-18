@@ -52,6 +52,25 @@ sudo git checkout master
 php composer.phar install
 ```
 
+### Database Setup
+**Note:** Skip this step if its already done while installing `stratum-mining`
+-   MySQL version:  `mysql Ver 14.14 Distrib 5.7.34`
+Install mySQL
+```
+sudo apt-get install mysql-server
+```
+If the secure installation does not launch automatically after the installation completes, enter the following command:
+```
+sudo mysql_secure_installation
+```
+This utility prompts you to define the mysql root password and other security-related options, including removing remote access to the root user and setting the root password. Create a database from the template
+```
+cd ~
+sudo mysql -p -e "create database mpos"
+sudo mysql -p mpos < sql/base_structure.sql
+```
+***Recommended***  *(optional)* Create and use a SQL user instead of root. Remember to give access to the database to the user.
+
 ### Configuration
 Change templates folder permission to `www-data`
 ```
@@ -82,22 +101,14 @@ You will also need to set up a proper, **random!**  `$config['SALT']`  and anoth
 
 Edit any other configurations as required in the config file.
 
+### Mailserver Setup
 
-### Database Setup
-**Note:** Skip this step if its already done while installing `stratum-mining`
--   MySQL version:  `mysql Ver 14.14 Distrib 5.7.34`
-Install mySQL
+To allow your site to send messages you need to set up the mail server.
 ```
-sudo apt-get install mysql-server
+sudo apt-get install postfix
 ```
-If the secure installation does not launch automatically after the installation completes, enter the following command:
-```
-sudo mysql_secure_installation
-```
-This utility prompts you to define the mysql root password and other security-related options, including removing remote access to the root user and setting the root password. Create a database from the template
-```
-cd ~
-sudo mysql -p -e "create database mpos"
-sudo mysql -p mpos < sql/base_structure.sql
-```
-***Recommended***  *(optional)* Create and use a SQL user instead of root. Remember to give access to the database to the user.
+Accept `internet server` and keep the defaults. This will set up Postfix.
+
+Change the default email id `test@example.com` in the following files:
+- [ ] include/config/admin_settings.inc.php 
+- [ ] include/classes/mail.class.php
