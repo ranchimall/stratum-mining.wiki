@@ -55,6 +55,7 @@ php composer.phar install
 ### Database Setup
 **Note:** Skip this step if its already done while installing `stratum-mining`
 - [X] MySQL version:  `mysql Ver 14.14 Distrib 5.7.34`
+
 Install mySQL
 ```
 sudo apt-get install mysql-server
@@ -114,11 +115,19 @@ Change the default email id `test@example.com` in the following files:
 - `include/classes/mail.class.php`
 
 ### Apache Configuration
-In `/etc/apache2/sites-available/000-default.conf` change the `DocumentRoot` value as
+In `/etc/apache2/sites-available/000-default.conf` change the `ServerName` and `DocumentRoot` value as
 ```
+ServerName <www.example.com>
 DocumentRoot /var/www/MPOS/public/
 ```
 If you are using Nginx and changing the port for apache, then change the http port in the following files: 
 - `include/classes/user.class.php: line 668`
 - `include/pages/login.inc.php: line 35`
 - `include/pages/account/reset_failed.inc.php: line 7`
+
+**Note:** For Nginx `ServerName` is not required in the apache site conf file above.
+
+### Conclusion
+Open the website in a browser and MPOS homepage should be displayed.
+
+For Miners, The quickstart guide can be found [here](Mining).
