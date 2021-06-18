@@ -2,7 +2,7 @@
 
 ### OS Setup
 
--   Ubuntu version:  `Ubuntu 18.04.5 LTS`
+- [X] Ubuntu version:  `Ubuntu 18.04.5 LTS`
 
 Update your server:
 
@@ -11,7 +11,7 @@ sudo apt-get update
 sudo apt-get dist-upgrade
 ```
 ### Dependencies
-- Apache version: `Apache/2.4.29 (Ubuntu)`
+- [X] Apache version: `Apache/2.4.29 (Ubuntu)`
 
 Install the folowing dependencies
 ```
@@ -54,7 +54,7 @@ php composer.phar install
 
 ### Database Setup
 **Note:** Skip this step if its already done while installing `stratum-mining`
--   MySQL version:  `mysql Ver 14.14 Distrib 5.7.34`
+- [X] MySQL version:  `mysql Ver 14.14 Distrib 5.7.34`
 Install mySQL
 ```
 sudo apt-get install mysql-server
@@ -110,5 +110,15 @@ sudo apt-get install postfix
 Accept `internet server` and keep the defaults. This will set up Postfix.
 
 Change the default email id `test@example.com` in the following files:
-- [ ] include/config/admin_settings.inc.php 
-- [ ] include/classes/mail.class.php
+- `include/config/admin_settings.inc.php`
+- `include/classes/mail.class.php`
+
+### Apache Configuration
+In `/etc/apache2/sites-available/000-default.conf` change the `DocumentRoot` value as
+```
+DocumentRoot /var/www/MPOS/public/
+```
+If you are using Nginx and changing the port for apache, then change the http port in the following files: 
+- `include/classes/user.class.php: line 668`
+- `include/pages/login.inc.php: line 35`
+- `include/pages/account/reset_failed.inc.php: line 7`
