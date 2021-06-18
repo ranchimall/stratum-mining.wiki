@@ -36,8 +36,48 @@ Fetch the latest version of  `MPOS`:
 ```
 sudo git clone git://github.com/MPOS/php-mpos.git MPOS
 ```
+
+Change the folder permission
+```
+sudo chmod -R 777 MPOS
+```
+*(optional)* If required, ownership of the folder can also be changed to user
+```
+sudo chown -R <user> MPOS
+```
+Install MPOS
 ```
 cd MPOS
 sudo git checkout master
 php composer.phar install
 ```
+
+### Configuration
+Change templates folder permission to `www-data`
+```
+sudo chown -R www-data templates/compile templates/cache logs
+```
+We need to configure the project to work on our newly installed server:
+```
+sudo cp include/config/global.inc.dist.php include/config/global.inc.php
+```
+Now edit the configuration file and adjust the settings to match your database and cryptocoin RPC Client:
+```
+$config['db']['host'] = 'localhost';
+$config['db']['user'] = 'root';
+$config['db']['pass'] = 'root';
+$config['db']['port'] = 3306;
+$config['db']['name'] = 'mpos';
+[...]
+$config['wallet']['type'] = 'http';
+$config['wallet']['host'] = 'localhost:19334';
+$config['wallet']['username'] = 'testnet';
+$config['wallet']['password'] = 'testnet';
+[...]
+$config['gettingstarted']['stratumurl'] = 'localhost';
+
+```
+
+You will also need to setup a proper, **random!**  `$config['SALT']`  and another  `$config['SALTY']`  secret! If you forgot that, you will get an error message after installing MPOS:  *You absolutely SHOULD NOT leave your SALT or SALTY default changing them will require registering again*. SALT and SALTY must be a minimum of 24 characters or you will get an error message: 'SALT or SALTY is too short, they should be more than 24 characters and changing them will require users to register again.
+
+Edit any other configurations as required in the config file.
