@@ -90,6 +90,13 @@ sudo mysql -p mpos < stratum-mining/sql/base_structure.sql
 ```
 ***Recommended*** *(optional)* Create and use a SQL user instead of root. Remember to give access to the database to the user.
 
+Create username and password for MySQL
+```
+CREATE USER '<sql-username>'@'localhost' IDENTIFIED WITH mysql_native_password BY '<sql-password>';
+GRANT ALL PRIVILEGES ON mpos.* TO '<sql-username>'@'localhost';
+FLUSH PRIVILEGES;
+```
+
 ###  Configuration
 Now that we have everything installed we can configure `stratum-mining` to run:
 ```
