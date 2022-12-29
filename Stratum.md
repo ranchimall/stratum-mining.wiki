@@ -29,13 +29,14 @@ Dependency versions
 
 Install the python modules
 ```
-sudo pip install distribute
-sudo pip install setuptools-rust==0.10.3
-sudo pip install twisted
-sudo pip install ecdsa
-sudo pip install pyopenssl
-sudo pip install autobahn
-sudo pip install typing
+pip install distribute==0.7.3
+pip install setuptools-rust==0.10.3
+pip install twisted==17.9.0
+pip install ecdsa==0.17.0
+pip install pyopenssl==17.5.0
+pip install autobahn==19.11.2
+pip install typing==3.10.0.0
+pip install automat==0.6.0
 ```
 Module versions
 - [X] distribute: `0.7.3`
@@ -46,6 +47,7 @@ Module versions
 - [X] autobahn: `19.11.2`
 - [X] cryptography: `3.3.2`
 - [X] typing: `3.10.0.0`
+- [X] automat: `0.6.0`
 
 ### Download
 Download the repo
